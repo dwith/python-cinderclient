@@ -16,3 +16,6 @@ build
 dist
 cinderclient/versioninfo
 python_cinderclient.egg-info
+# pixi environments
+.pixi/*
+!.pixi/config.toml
